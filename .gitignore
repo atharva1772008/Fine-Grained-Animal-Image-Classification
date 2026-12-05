@@ -1,14 +1,19 @@
-# Python environment
-.venv/
-venv/
+
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
 
-# Jupyter
-.ipynb_checkpoints/
+# Virtual environment
+.venv/
+venv/
+env/
 
 # Dataset
 data/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # Model checkpoints
 *.pth
@@ -18,3 +23,9 @@ data/
 # Temporary files
 .DS_Store
 Thumbs.db
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
