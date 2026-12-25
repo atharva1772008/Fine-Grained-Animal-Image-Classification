@@ -6,5 +6,6 @@ matplotlib
 scikit-learn
 Pillow
 streamlit
-tqdm
 plotly
+tqdm
+huggingface_hub
