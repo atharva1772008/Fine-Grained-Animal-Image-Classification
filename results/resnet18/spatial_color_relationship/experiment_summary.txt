@@ -1,0 +1,25 @@
+SPATIAL COLOUR RELATIONSHIP ANALYSIS
+=======================================================
+
+Images analysed: 238
+Breeds: 12
+Grid: 4x4
+Foreground: Oxford-IIIT Pet trimap label 1 only
+Boundary and background pixels excluded
+No model training or inference performed
+Primary outcome: grayscale margin - RGB margin
+
+Interpretation:
+Negative margin changes indicate that grayscale reduced the true-class margin.
+Positive margin changes indicate improvement under grayscale.
+
+Statistical analysis uses breed-stratified permutation tests and bootstrap confidence intervals.
+P-values are adjusted separately for each outcome using Benjamini-Hochberg correction.
+
+Limitations:
+1. Only 238 validation images across 12 breeds.
+2. The grid is relative to the foreground bounding box, not anatomical body regions.
+3. Foreground includes the whole animal, not only fur.
+4. Correlation does not establish causation.
+5. Multiple regional tests require cautious interpretation.
+6. The official test set was not used.

@@ -1,0 +1,3 @@
+breed,image_count,rgb_correct,grayscale_correct,rgb_accuracy,grayscale_accuracy,accuracy_change_percentage_points,prediction_changes
+Bengal,20,15,6,75.0,30.0,-45.0,10
+Egyptian_Mau,19,17,18,89.47368421052632,94.73684210526315,5.263157894736836,1

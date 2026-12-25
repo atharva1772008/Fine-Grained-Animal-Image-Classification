@@ -1,0 +1,27 @@
+
+RGB VS GRAYSCALE ABLATION EXPERIMENT
+====================================
+
+Total images: 39
+
+RGB accuracy: 82.05%
+Grayscale accuracy: 61.54%
+
+Accuracy change:
+-20.51 percentage points
+
+Predictions changed:
+11/39
+
+Correctness changed:
+10/39
+
+Interpretation:
+This experiment measures the effect of removing colour
+information from the input of the existing trained model.
+
+It does not establish that colour is the only feature
+used by the model.
+
+Grayscale conversion also changes image statistics and
+may create a distribution shift relative to training.
