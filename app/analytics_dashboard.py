@@ -379,6 +379,26 @@ if page == "Live image classifier":
         "A checkpoint under results/resnet18/ takes priority."
     )
 
+    st.warning(
+        "**Important limitation:** this model was trained to recognise only 37 breeds. Images of other breeds, "
+        "mixed breeds, wild animals or non-animal objects may receive incorrect predictions, because the model "
+        "is not designed to detect unsupported inputs."
+    )
+    with st.expander("See the 37 supported breeds"):
+        st.markdown("**25 dog breeds**")
+        st.markdown(
+            "American Bulldog · American Pit Bull Terrier · Basset Hound · Beagle · Boxer · Chihuahua · "
+            "English Cocker Spaniel · English Setter · German Shorthaired · Great Pyrenees · Havanese · "
+            "Japanese Chin · Keeshond · Leonberger · Miniature Pinscher · Newfoundland · Pomeranian · Pug · "
+            "Saint Bernard · Samoyed · Scottish Terrier · Shiba Inu · Staffordshire Bull Terrier · "
+            "Wheaten Terrier · Yorkshire Terrier"
+        )
+        st.markdown("**12 cat breeds**")
+        st.markdown(
+            "Abyssinian · Bengal · Birman · Bombay · British Shorthair · Egyptian Mau · Maine Coon · "
+            "Persian · Ragdoll · Russian Blue · Siamese · Sphynx"
+        )
+
     uploaded_file = st.file_uploader(
         "Choose a pet photograph",
         type=["jpg", "jpeg", "png"],
